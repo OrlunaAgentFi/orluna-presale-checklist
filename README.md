@@ -1,6 +1,9 @@
 # Orluna Presale Checklist: How to Buy $ORLUNA at $0.01 Before Listing
 
-The **$ORLUNA presale is live at $0.01**, with a planned listing price of **$0.05**. This checklist helps you verify the official link, token facts, audits, and buying steps before participating. Official presale: [https://orluna.ai/presale](https://orluna.ai/presale)
+The **$ORLUNA presale is live at $0.01**, with a planned listing price of **$0.05**. This checklist helps you verify the official link, token facts, audits, and buying steps before participating.
+
+Official presale: [https://orluna.ai/presale](https://orluna.ai/presale)
+Official site: [Orluna](https://orluna.ai/)
 
 ## Orluna presale checklist
 
@@ -32,16 +35,8 @@ Orluna is an AI trading agent on Solana that can trade SOL, copy whale wallets, 
 
 There is no minimum buy. Purchase bonuses shown on the presale page are **+10% on any amount, +25% from $500, and +40% from $2,000**.
 
-### 6. Read the guides before and after buying
+## Contact
 
-For setup guides, tokenomics, staking and safety information, visit the Orluna blog: [https://orluna.ai/blog](https://orluna.ai/blog)
+Orluna Team — orlunahq@gmail.com
 
-## Official links
-
-- Presale: https://orluna.ai/presale
-- Blog: https://orluna.ai/blog
-- X: [@OrlunaAI](https://x.com/OrlunaAI)
-
-> Crypto presales are volatile and carry risk. Verify the mint, audits and terms yourself, start with an amount you understand, and do your own research before participating. This article is educational information, not financial advice.
-
-— Orluna Team
+Informational only, not financial advice. Verify the contract on https://orluna.ai/presale before participating.
